@@ -8,7 +8,7 @@ jobs:
       contents: write
     strategy:
       matrix:
-        java: [ 21 ]
+        java: [ 25 ]
         os: [ ubuntu-22.04 ]
     runs-on: ${{ matrix.os }}
     steps:
@@ -22,7 +22,7 @@ jobs:
         uses: actions/setup-java@v4
         with:
           java-version: ${{ matrix.java }}
-          distribution: 'microsoft'
+          distribution: 'temurin'
 
       - name: make gradle wrapper executable
         if: ${{ runner.os != 'Windows' }}
@@ -40,10 +40,10 @@ jobs:
           curseforge-id: 663213
           curseforge-token: ${{ secrets.CURSEFORGE_TOKEN }}
 
-          name: "[1.21] FeyTweaks 1.2.8"
+          name: "[26.4] FeyTweaks 1.2.8"
           changelog-file: CHANGELOG.*
           game-versions: |
-            1.21
+            26.4
 
           dependencies: |
             fabric-api
