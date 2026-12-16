@@ -1,6 +1,7 @@
 {
   "feytweaks.midnightconfig.title": "FeyTweaks",
 
+  "key.category.feytweaks.config": "FeyTweaks",
   "key.feytweaks.openConfigKey": "Open config menu",
   "feytweaks.midnightconfig.toggleMod": "Enable mod: ",
 
@@ -13,7 +14,6 @@
   "feytweaks.midnightconfig.fastGlowToShadow": "Outline of glow effect -> Text shadow + Optimization [Beta]: ",
   "feytweaks.midnightconfig.hideGlow": "Hide glow effect in the distance: ",
   "feytweaks.midnightconfig.hideGlowDistance": "Min. distance to hide §nglow effect§r: ",
-  "feytweaks.midnightconfig.optimizeGlow": "Glow optimization [Beta]: ",
 
   "feytweaks.midnightconfig.beacons": "§l§nBeacons",
   "feytweaks.midnightconfig.hideBeam": "Hide beams in the distance: ",
